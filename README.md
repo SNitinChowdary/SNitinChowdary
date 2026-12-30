@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nitinxai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nitinxai.vercel.app-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio: nitinxai.vercel.app"></a>
+  <a href="https://snitinchowdary.github.io/"><img src="https://img.shields.io/badge/Portfolio-snitinchowdary.github.io-111111?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio: snitinchowdary.github.io"></a>
   <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/"><img src="https://img.shields.io/badge/LinkedIn-Nitin%20Chowdary%20Sakhamuri-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Nitin Chowdary Sakhamuri"></a>
   <a href="mailto:nitinsakhamuri21@gmail.com"><img src="https://img.shields.io/badge/Email-nitinsakhamuri21%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email: nitinsakhamuri21@gmail.com"></a>
 </p>
@@ -63,6 +63,7 @@
 |---|---|---|
 | [**Human Anomaly Detection**](https://github.com/SNitinChowdary/Human-Anomaly-Detection) | Spots people, weapons and people carrying weapons in a live camera feed in real time, using a custom-trained YOLOv5 model. | Python · PyTorch · YOLOv5 · OpenCV |
 | [**Database Interaction Using LLM**](https://github.com/SNitinChowdary/Database-Interaction-Using-Large-Language-Model) | Ask a database questions in plain English. Gemini writes the SQL, and the app runs it and shows the answer. | Python · Streamlit · Google Gemini · SQLite |
+| [**AI Resume Screening**](https://github.com/SNitinChowdary/AI-Resume-Screening) | Job seekers match their resume to a job and get interview prep; recruiters screen a stack of resumes at once and export the shortlist to Excel. | Python · Streamlit · Google Gemini |
 | [**Job Tracker**](https://github.com/SNitinChowdary/Job-Tracker) | A kanban board for the job search, where Claude writes a tailored cover letter, resume bullets, interview prep and a company brief for each job. | JavaScript · Claude API · IndexedDB |
 
 **Also built:**
@@ -86,4 +87,4 @@
 
 ---
 
-<p align="center">Thanks for visiting. Feel free to visit my <a href="https://nitinxai.vercel.app/">portfolio</a>, connect on <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/">LinkedIn</a> or reach out by <a href="mailto:nitinsakhamuri21@gmail.com">email</a>.</p>
+<p align="center">Thanks for visiting. Feel free to visit my <a href="https://snitinchowdary.github.io/">portfolio</a>, connect on <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/">LinkedIn</a> or reach out by <a href="mailto:nitinsakhamuri21@gmail.com">email</a>.</p>
