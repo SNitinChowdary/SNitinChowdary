@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/"><img src="https://img.shields.io/badge/LinkedIn-Nitin%20Chowdary%20Sakhamuri-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Nitin Chowdary Sakhamuri"></a>
   <a href="mailto:nitinsakhamuri21@gmail.com"><img src="https://img.shields.io/badge/Email-nitinsakhamuri21%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email: nitinsakhamuri21@gmail.com"></a>
 </p>
 
@@ -74,4 +75,4 @@
 
 ---
 
-<p align="center">Thanks for visiting. Feel free to reach out by <a href="mailto:nitinsakhamuri21@gmail.com">email</a>.</p>
+<p align="center">Thanks for visiting. Feel free to connect on <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/">LinkedIn</a> or reach out by <a href="mailto:nitinsakhamuri21@gmail.com">email</a>.</p>
