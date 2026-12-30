@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://nitinxai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nitinxai.vercel.app-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio: nitinxai.vercel.app"></a>
   <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/"><img src="https://img.shields.io/badge/LinkedIn-Nitin%20Chowdary%20Sakhamuri-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Nitin Chowdary Sakhamuri"></a>
   <a href="mailto:nitinsakhamuri21@gmail.com"><img src="https://img.shields.io/badge/Email-nitinsakhamuri21%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email: nitinsakhamuri21@gmail.com"></a>
 </p>
@@ -15,15 +16,15 @@
 
 ### About me
 
-- Automation Engineer at **Genpact** since September 2025, building automations that cut manual effort and save time
+- Engineer, Automation at **Genpact** (Hyderabad) since September 2025, building automations that cut manual effort and save time
 - B.Tech in **Artificial Intelligence & Machine Learning**, Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology (2021–2025)
 - Selected among the **top 10 projects** at university level for the **Smart India Hackathon**
 - Open to opportunities in automation, AI and machine learning engineering
 
 ### Experience
 
-**Automation Engineer · Genpact**<br>
-*September 2025 – Present*
+**Engineer, Automation · Genpact**<br>
+*September 2025 – Present · Hyderabad, India*
 
 - Contributed to automation work that reduced manual effort for teams across the organization
 - Helped save a significant amount of time by automating repetitive tasks and processes
@@ -41,10 +42,12 @@
 
 **AI & machine learning**<br>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
 <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" alt="YOLO">
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
 <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
 <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
 
 **Data, cloud & tools**<br>
@@ -68,11 +71,19 @@
 
 ### Certifications
 
-- AWS Academy Cloud Foundations
-- AWS Academy Machine Learning Foundations
+**Generative AI & Claude**
+- Claude Code in Action
+- Introduction to Agent Skill
+- What Is Generative AI?
+
+**Cloud & machine learning**
+- AWS Academy Graduate: AWS Academy Cloud Foundations
+- AWS Academy Graduate: AWS Academy Machine Learning Foundations
+
+**Networking**
 - Cisco CCNA: Introduction to Networks
 - Cisco CCNA: Switching, Routing and Wireless Essentials
 
 ---
 
-<p align="center">Thanks for visiting. Feel free to connect on <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/">LinkedIn</a> or reach out by <a href="mailto:nitinsakhamuri21@gmail.com">email</a>.</p>
+<p align="center">Thanks for visiting. Feel free to visit my <a href="https://nitinxai.vercel.app/">portfolio</a>, connect on <a href="https://www.linkedin.com/in/nitin-chowdary-sakhamuri-205b49292/">LinkedIn</a> or reach out by <a href="mailto:nitinsakhamuri21@gmail.com">email</a>.</p>
