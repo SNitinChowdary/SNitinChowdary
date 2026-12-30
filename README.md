@@ -14,10 +14,18 @@
 
 ### About me
 
-- Automation Engineer, working at the meeting point of automation and AI
+- Automation Engineer at **Genpact** since September 2025, building automations that cut manual effort and save time
 - B.Tech in **Artificial Intelligence & Machine Learning**, Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology (2021–2025)
 - Selected among the **top 10 projects** at university level for the **Smart India Hackathon**
 - Open to opportunities in automation, AI and machine learning engineering
+
+### Experience
+
+**Automation Engineer · Genpact**<br>
+*September 2025 – Present*
+
+- Contributed to automation work that reduced manual effort for teams across the organization
+- Helped save a significant amount of time by automating repetitive tasks and processes
 
 ### Tech stack
 
